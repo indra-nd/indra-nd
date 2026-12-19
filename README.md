@@ -35,9 +35,13 @@ Cybersecurity enthusiast focused on web security, SOC, and penetration testing. 
 
 | Project | What it is |
 | --- | --- |
-| [Cybersecurity-Portofolio](https://github.com/indra-nd/Cybersecurity-Portofolio) | My cybersecurity portfolio — projects, write-ups, and certificates |
-| OWASP Juice Shop | Web security lab — SQL injection, Broken Access Control (IDOR), and other OWASP Top 10 vulnerabilities, documented with mitigations |
-| Advent of Cyber 2026 | TryHackMe AoC 2026 (1–24 Dec 2026) — one challenge a day, with write-ups |
+| [Cybersecurity-Portofolio](https://indra-nd.github.io/Cybersecurity-Portofolio/) | My cybersecurity portfolio — projects, write-ups, and certificates |
+| [Advent of Cyber 2026](https://indra-nd.github.io/Cybersecurity-Portofolio/TryHackMe/Advent-of-Cyber-2026/) | TryHackMe AoC 2026 (1–24 Dec 2026) — one challenge a day, with write-ups |
+| [Advent of Cyber 2025](https://indra-nd.github.io/Cybersecurity-Portofolio/TryHackMe/Advent-of-Cyber-2025/) | TryHackMe AoC 2025 — 24 daily challenges completed, with write-ups and certificate |
+| [Hacker Holidays](https://indra-nd.github.io/Cybersecurity-Portofolio/TryHackMe/Holiday-Hacker/) | TryHackMe Hacker Holidays — 14 rooms at the Byte Lotus hotel, with write-ups and certificate |
+| [Pre Security](https://indra-nd.github.io/Cybersecurity-Portofolio/TryHackMe/Pre-Security/) | TryHackMe Pre Security learning path — module notes and certificate |
+| [GRC Policy Project](https://indra-nd.github.io/Cybersecurity-Portofolio/GRC/grc-policy-project/) | Acceptable Use Policy and Password Policy for a fictional small business (Kopi Senja), based on NIST SP 800-63B |
+| [OWASP Juice Shop](https://indra-nd.github.io/Cybersecurity-Portofolio/Homelab/OWASP-Juice-Shop/) | Web security lab — SQL injection, Broken Access Control (IDOR), and other OWASP Top 10 vulnerabilities, documented with mitigations |
 
 ## Skills
 
@@ -54,10 +58,6 @@ Cybersecurity enthusiast focused on web security, SOC, and penetration testing. 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=indra-nd&show_icons=true&theme=github_dark&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=indra-nd&layout=compact&theme=github_dark&hide_border=true)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=indra-nd&theme=github-dark-blue&hide_border=true)
-
-## Contribution Activity
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=indra-nd&theme=github-dark&hide_border=true)
 
 ## Contact
 
