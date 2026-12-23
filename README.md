@@ -63,4 +63,5 @@ Cybersecurity enthusiast focused on web security, SOC, and penetration testing. 
 
 - GitHub: [@indra-nd](https://github.com/indra-nd)
 - LinkedIn: [indrarisqiawan](https://www.linkedin.com/in/indrarisqiawan/)
+- Medium: [indrarisqiawan](https://medium.com/@indrarisqiawan)
 - Email: indrarisqiawan@yahoo.com
